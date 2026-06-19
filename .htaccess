@@ -1,0 +1,12 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Redirect directories to their index.php
+    RewriteRule ^templates/?$        templates/index.php        [L]
+    RewriteRule ^documents/?$        documents/index.php        [L]
+    RewriteRule ^document_titles/?$  document_titles/index.php  [L]
+</IfModule>
